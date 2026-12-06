@@ -416,5 +416,21 @@ namespace LumiTool.BDSPWwiseCloners
                 GenerateNewPlaylistItemIDs(wd, playlistItem.playList, update);
             }
         }
+
+        protected bool TryFindFirstMatchingEvent(WwiseData wd, Predicate<Event> predicate, out uint id)
+        {
+            var events = wd.objectsByID.Where(kvp => kvp.Value is Event).ToDictionary(kvp => kvp.Key, kvp => kvp.Value as Event);
+            foreach (var (k, v) in events)
+            {
+                if (predicate(v))
+                {
+                    id = k;
+                    return true;
+                }
+            }
+
+            id = 0;
+            return false;
+        }
     }
 }

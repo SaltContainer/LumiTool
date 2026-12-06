@@ -19,6 +19,7 @@ namespace LumiTool.Forms
             { "Pokémon Cry Set (PLAY_PV_001_00_0*)",          (BDSPWwiseEventType.POKEMON_CRY_SET, false) },
             { "Simple Sound Effect (S_FI001)",                (BDSPWwiseEventType.SIMPLE_SOUND_EFFECT, false) },
             { "Simple Fanfare (M_FI001)",                     (BDSPWwiseEventType.SIMPLE_FANFARE, false) },
+            { "Non-Delphis_Main Sound Effect (Automatic)",    (BDSPWwiseEventType.AUTOMATIC_SOUND_EFFECT, false) },
         };
 
         WwiseData bank;
