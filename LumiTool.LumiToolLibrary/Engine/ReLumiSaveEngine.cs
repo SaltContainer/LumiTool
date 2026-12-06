@@ -64,7 +64,8 @@ namespace LumiTool.Engine
 
         private void MigrateToDEV2(JsonNode saveFile)
         {
-
+            for (int i=3500; i<=3700; i++)
+                saveFile["boolValues"][i] = true;
         }
 
         private void MigrateToDEV3(JsonNode saveFile)

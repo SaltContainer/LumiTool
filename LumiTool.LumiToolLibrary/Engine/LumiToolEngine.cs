@@ -26,6 +26,7 @@ namespace LumiTool.Engine
             wwiseEngine = new WwiseEngine(this);
             configEngine = new ConfigEngine(this);
             loggerEngine = new LoggerEngine(this);
+            reLumiSaveEngine = new ReLumiSaveEngine(this);
             wonderCardEngine = new WonderCardEngine(this);
         }
 
